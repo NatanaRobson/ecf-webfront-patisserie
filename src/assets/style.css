@@ -57,14 +57,14 @@ article{
     display: flex;
     background-color: white;
     padding: 2em;
-    justify-content: space-between;
 }
 
-#concours_2026 > *{
+#concours_2026 > p{
     /* display: inline-box; */
-    width: 50%;
+    /* width: 33%; */
+    /* margin-right: 44px; */
+    /* justify-content: right; */
 }
-
 #expo{
     height: auto;
     max-width: 33%;
@@ -76,6 +76,25 @@ article{
     border-style: solid;
     border-width: 1px;
 }
+
+.cadre {
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    overflow: hidden;
+}
+
+.cadre > img{
+    aspect-ratio: 16/9;
+    width: 300px;
+}
+.cadre > span, img {
+    margin-bottom: 1em;
+}
+.cadre > span{
+    margin-left: 1em;
+}
+
 
 a {
     text-decoration: none;
