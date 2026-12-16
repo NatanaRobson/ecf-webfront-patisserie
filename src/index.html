@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="fr-fr">
+<html lang="fr-FR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Concours de Patisserie</title>
     <link rel="stylesheet" href="./assets/style.css">
-    <script src="./assets/main.js" type="module"></script>
+    <script src="./assets/main.js" type="module" defer></script>
 </head>
 <body>
     <div id="concours">
@@ -32,13 +32,29 @@
                 <h2>Les six candidats et leurs créations</h2>
                 <p>Découvrez les six pâtissiers amateurs sélectionnés cette année et la pâtisserie <br> signature présentée au jury.</p>
                 <div id="gallerie" class="collection">
-                    <article class="cadre">
+                    {# <article class="cadre">
                         <img src="./data/camille_laurent.jpg" alt="pâtisserie">
                         <span class="gras">Nom ARTISAN</span>
                         <br>
                         <span>Intitulé Création</span>
-                    </article>
+                    </article> #}
                 </div>
+            </section>
+            <section>
+                <h2>Classement général des six candidats</h2>
+                <table>
+                    <thead>
+                        <th>Rang</th>
+                        <th>Candidat</th>
+                        <th>Pâtisserie</th>
+                        <th>Goût</th>
+                        <th>Présentation</th>
+                        <th>Originalité</th>
+                        <th>Moyenne générale</th>
+                    </thead>
+                    <tbody id="classement">
+                    </tbody>
+                </table>
             </section>
         </main>
 
